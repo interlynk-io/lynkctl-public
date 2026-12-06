@@ -1,0 +1,765 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:3474fbf1-5414-543d-9919-aa3842b07729",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-02T00:00:00Z",
+    "lifecycles": [
+      {
+        "phase": "post-build"
+      }
+    ],
+    "tools": {
+      "components": [
+        {
+          "bom-ref": "tool:lynkctl",
+          "type": "application",
+          "supplier": {
+            "name": "Interlynk Inc",
+            "url": [
+              "https://www.interlynk.io"
+            ]
+          },
+          "name": "lynkctl",
+          "version": "v0.4.4",
+          "externalReferences": [
+            {
+              "url": "https://github.com/interlynk-io/lynkctl",
+              "type": "vcs"
+            }
+          ],
+          "properties": [
+            {
+              "name": "interlynk:cpe:source",
+              "value": "native-policy"
+            },
+            {
+              "name": "interlynk:cpe:status",
+              "value": "product_unmapped"
+            },
+            {
+              "name": "interlynk:cpe:reason",
+              "value": "no reviewed exact tool binding for this producer and release; similarly named products and runtimes are separate"
+            }
+          ]
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "b860ddbf42617a68",
+      "type": "application",
+      "name": "sbom_demo_make_IAR",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "54cb20024c1ad43cce7ae82c4ff4bd34983805ec076274a9aa7a1b4f6665a226"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f57db8746067df77f441136cc36c90a537ff6c84c05dab93f30f8f01aa7bb6c396126d26ff5b521965065bdf7dd4be5806cd280b5a67902ab957d3f51c2c75be"
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "sbom_demo_make_IAR.bin",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "f57db8746067df77f441136cc36c90a537ff6c84c05dab93f30f8f01aa7bb6c396126d26ff5b521965065bdf7dd4be5806cd280b5a67902ab957d3f51c2c75be"
+            }
+          ],
+          "type": "distribution"
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "sbom_demo_make_IAR.bin"
+        },
+        {
+          "name": "interlynk:build:system",
+          "value": "gnu-make"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "application identity requires a reviewed product binding or explicit CPE declaration"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "native-policy"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "product_unmapped"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "cdx:reproducible",
+        "value": "true"
+      },
+      {
+        "name": "interlynk:dependency_graph:completeness",
+        "value": "unknown"
+      },
+      {
+        "name": "interlynk:oss_index_db:built_at",
+        "value": "2026-11-07T19:58:20Z"
+      },
+      {
+        "name": "interlynk:oss_index_db:db_key",
+        "value": "oss-index/oss-index-v3-20261107.db.zst"
+      },
+      {
+        "name": "interlynk:oss_index_db:format_version",
+        "value": "3"
+      },
+      {
+        "name": "interlynk:oss_index_db:sha256",
+        "value": "ce683a96945be407bb2d37db8a8964cedf1c8c83846d13010e64d96130e6202f"
+      },
+      {
+        "name": "interlynk:oss_index_db:size_compressed",
+        "value": "440126085"
+      },
+      {
+        "name": "interlynk:oss_index_db:size_uncompressed",
+        "value": "1441935360"
+      }
+    ]
+  },
+  "components": [
+    {
+      "bom-ref": "1f8c01f79d57da0f",
+      "type": "library",
+      "supplier": {
+        "name": "Arm Limited",
+        "url": [
+          "https://github.com/ARM-software/CMSIS_5"
+        ]
+      },
+      "name": "iar_cortexM4lf_math",
+      "version": "5.6.0",
+      "description": "Cortex Microcontroller Software Interface Standard (CMSIS) v5 — vendor-independent hardware abstraction layer for Cortex-M and Cortex-A processors, covering Core, DSP, NN, RTOS, and Driver components.",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "concluded"
+          }
+        }
+      ],
+      "purl": "pkg:github/arm-software/cmsis_5@5.6.0",
+      "externalReferences": [
+        {
+          "url": "https://github.com/ARM-software/CMSIS_5",
+          "type": "vcs"
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:archive",
+          "value": "archive"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:filename",
+          "value": "iar_cortexM4lf_math.a"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "structured"
+        },
+        {
+          "name": "interlynk:cpe:index_tag",
+          "value": "5.6.0"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "version selection policy is not confirmed release evidence: binary-source-confirmed"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "oss-index"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "version_unresolved"
+        },
+        {
+          "name": "interlynk:linker:archive_member",
+          "value": "arm_common_tables.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members",
+          "value": "arm_common_tables.o; arm_sin_f32.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members_count",
+          "value": "2"
+        },
+        {
+          "name": "interlynk:linker:contribution",
+          "value": "confirmed"
+        },
+        {
+          "name": "interlynk:linker:map_file",
+          "value": "sbom_demo_make_IAR.map"
+        },
+        {
+          "name": "interlynk:oss_index:indexed_range",
+          "value": "5.0.0–5.9.0"
+        },
+        {
+          "name": "interlynk:oss_index:version_candidates",
+          "value": "5.6.0"
+        },
+        {
+          "name": "interlynk:oss_index:version_method",
+          "value": "binary-source-confirmed"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "vendored"
+        },
+        {
+          "name": "lynkctl:link_type",
+          "value": "static"
+        }
+      ]
+    },
+    {
+      "bom-ref": "41cc5efe54ec1a54",
+      "type": "library",
+      "supplier": {
+        "name": "IAR Systems",
+        "url": [
+          "https://www.iar.com"
+        ]
+      },
+      "manufacturer": {
+        "name": "IAR Systems",
+        "url": [
+          "https://www.iar.com"
+        ]
+      },
+      "name": "IAR ARM Runtime",
+      "version": "10.10.2.628",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "LicenseRef-IAR-Proprietary",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "purl": "pkg:generic/iar-arm-runtime@10.10.2.628",
+      "properties": [
+        {
+          "name": "bsi:component:archive",
+          "value": "archive"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:filename",
+          "value": "rt7M_tl.a"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "structured"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "runtime product/release binding is unverified; compiler, linker, IDE and saved-by versions are not independent runtime releases"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "native-policy"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "version_unresolved"
+        },
+        {
+          "name": "interlynk:iar:map_linker_version",
+          "value": "10.10.2.628"
+        },
+        {
+          "name": "interlynk:iar:project_saved_by_version",
+          "value": "8.32.1.18618"
+        },
+        {
+          "name": "interlynk:iar:runtime_version_status",
+          "value": "inferred"
+        },
+        {
+          "name": "interlynk:iar:version_basis",
+          "value": "map linker version"
+        },
+        {
+          "name": "interlynk:linker:archive_member",
+          "value": "abimemcpy.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members",
+          "value": "abimemcpy.o; cexit.o; cexit_2.o; cmain.o; copy_init3.o; cstartup_m.o; data_init.o; i64divmod.o; i64divzer.o; memchr.o; strchr.o; strlen.o; xxexit.o; zero_init3.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members_count",
+          "value": "14"
+        },
+        {
+          "name": "interlynk:linker:contribution",
+          "value": "confirmed"
+        },
+        {
+          "name": "interlynk:linker:map_file",
+          "value": "sbom_demo_make_IAR.map"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "precompiled"
+        },
+        {
+          "name": "lynkctl:link_type",
+          "value": "static"
+        }
+      ]
+    },
+    {
+      "bom-ref": "7d43d078e1048236",
+      "type": "library",
+      "supplier": {
+        "name": "IAR Systems",
+        "url": [
+          "https://www.iar.com"
+        ]
+      },
+      "manufacturer": {
+        "name": "IAR Systems",
+        "url": [
+          "https://www.iar.com"
+        ]
+      },
+      "name": "IAR Math Library",
+      "version": "10.10.2.628",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "LicenseRef-IAR-Proprietary",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "purl": "pkg:generic/iar-math-library@10.10.2.628",
+      "properties": [
+        {
+          "name": "bsi:component:archive",
+          "value": "archive"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:filename",
+          "value": "m7M_tls.a"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "structured"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "runtime product/release binding is unverified; compiler, linker, IDE and saved-by versions are not independent runtime releases"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "native-policy"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "version_unresolved"
+        },
+        {
+          "name": "interlynk:iar:map_linker_version",
+          "value": "10.10.2.628"
+        },
+        {
+          "name": "interlynk:iar:project_saved_by_version",
+          "value": "8.32.1.18618"
+        },
+        {
+          "name": "interlynk:iar:runtime_version_status",
+          "value": "inferred"
+        },
+        {
+          "name": "interlynk:iar:version_basis",
+          "value": "map linker version"
+        },
+        {
+          "name": "interlynk:linker:archive_member",
+          "value": "dbladdsub.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members",
+          "value": "dbladdsub.o; dbldiv.o; dblmul.o; dbltou32.o; flttodbl.o; fpinit_m.o; frexp.o; u32todbl.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members_count",
+          "value": "8"
+        },
+        {
+          "name": "interlynk:linker:contribution",
+          "value": "confirmed"
+        },
+        {
+          "name": "interlynk:linker:map_file",
+          "value": "sbom_demo_make_IAR.map"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "precompiled"
+        },
+        {
+          "name": "lynkctl:link_type",
+          "value": "static"
+        }
+      ]
+    },
+    {
+      "bom-ref": "875c1cd05e7afdd3",
+      "type": "library",
+      "supplier": {
+        "name": "STMicroelectronics",
+        "url": [
+          "https://github.com/STMicroelectronics"
+        ]
+      },
+      "authors": [
+        {
+          "name": "MCD Application Team"
+        }
+      ],
+      "name": "cmsis_device_l4",
+      "version": "v1.7.5",
+      "description": "CMSIS Device MCU Component for STM32L4 series, providing ARM core modules and device definitions for STM32 products.",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "concluded"
+          }
+        }
+      ],
+      "copyright": "2017 STMicroelectronics",
+      "purl": "pkg:github/stmicroelectronics/cmsis-device-l4@v1.7.5",
+      "externalReferences": [
+        {
+          "url": "https://github.com/stmicroelectronics/cmsis-device-l4",
+          "type": "vcs"
+        }
+      ],
+      "properties": [
+        {
+          "name": "interlynk:cpe:index_tag",
+          "value": "v1.7.5"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "no approved exact CPE mapping for this release"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "oss-index"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "unmapped"
+        },
+        {
+          "name": "interlynk:oss_index:indexed_range",
+          "value": "v1.5.1–v1.7.5"
+        },
+        {
+          "name": "interlynk:oss_index:match_scope",
+          "value": "matched files only; not whole-release verification"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "vendored"
+        }
+      ]
+    },
+    {
+      "bom-ref": "97933a211fd54d52",
+      "type": "library",
+      "supplier": {
+        "name": "Arm Limited",
+        "url": [
+          "https://github.com/ARM-software/CMSIS_5"
+        ]
+      },
+      "name": "CMSIS_5",
+      "version": "5.6.0",
+      "description": "Cortex Microcontroller Software Interface Standard (CMSIS) v5 — vendor-independent hardware abstraction layer for Cortex-M and Cortex-A processors, covering Core, DSP, NN, RTOS, and Driver components.",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "concluded"
+          }
+        }
+      ],
+      "copyright": "2009-2019 Arm Limited; 2018-2019 Arm Limited; 2009-2018 Arm Limited; 2017-2019 IAR Systems; 2017-2019 Arm Limited",
+      "purl": "pkg:github/arm-software/cmsis_5@5.6.0",
+      "externalReferences": [
+        {
+          "url": "https://github.com/ARM-software/CMSIS_5",
+          "type": "vcs"
+        }
+      ],
+      "properties": [
+        {
+          "name": "interlynk:cpe:index_tag",
+          "value": "5.6.0"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "no approved exact CPE mapping for this release"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "oss-index"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "unmapped"
+        },
+        {
+          "name": "interlynk:oss_index:indexed_range",
+          "value": "5.0.0–5.9.0"
+        },
+        {
+          "name": "interlynk:oss_index:matched_file_count",
+          "value": "8"
+        },
+        {
+          "name": "interlynk:version:source_observation",
+          "value": "V5.2.0"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "vendored"
+        }
+      ]
+    },
+    {
+      "bom-ref": "e599c742c151f864",
+      "type": "library",
+      "supplier": {
+        "name": "IAR Systems",
+        "url": [
+          "https://www.iar.com"
+        ]
+      },
+      "manufacturer": {
+        "name": "IAR Systems",
+        "url": [
+          "https://www.iar.com"
+        ]
+      },
+      "name": "DLib",
+      "version": "10.10.2.628",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "LicenseRef-IAR-Proprietary",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "purl": "pkg:generic/iar-dlib@10.10.2.628",
+      "properties": [
+        {
+          "name": "bsi:component:archive",
+          "value": "archive"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:filename",
+          "value": "dl7M_tln.a"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "structured"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "runtime product/release binding is unverified; compiler, linker, IDE and saved-by versions are not independent runtime releases"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "native-policy"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "version_unresolved"
+        },
+        {
+          "name": "interlynk:iar:map_linker_version",
+          "value": "10.10.2.628"
+        },
+        {
+          "name": "interlynk:iar:project_saved_by_version",
+          "value": "8.32.1.18618"
+        },
+        {
+          "name": "interlynk:iar:runtime_version_status",
+          "value": "inferred"
+        },
+        {
+          "name": "interlynk:iar:version_basis",
+          "value": "map linker version"
+        },
+        {
+          "name": "interlynk:linker:archive_member",
+          "value": "abort.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members",
+          "value": "abort.o; exit.o; low_level_init.o; rand.o; sprintf.o; xfail_s.o; xprintflarge_nomb.o; xsprout.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members_count",
+          "value": "8"
+        },
+        {
+          "name": "interlynk:linker:contribution",
+          "value": "confirmed"
+        },
+        {
+          "name": "interlynk:linker:map_file",
+          "value": "sbom_demo_make_IAR.map"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "precompiled"
+        },
+        {
+          "name": "lynkctl:link_type",
+          "value": "static"
+        }
+      ]
+    },
+    {
+      "bom-ref": "f526b51379701599",
+      "type": "library",
+      "supplier": {
+        "name": "STMicroelectronics"
+      },
+      "name": "STM32CubeL4",
+      "version": "v1.18.2",
+      "description": "STM32Cube firmware package declared by CubeMX project metadata for L4",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "LicenseRef-SLA0044",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "purl": "pkg:github/stmicroelectronics/stm32cubel4@v1.18.2",
+      "externalReferences": [
+        {
+          "url": "https://github.com/STMicroelectronics/STM32CubeL4",
+          "type": "vcs"
+        }
+      ],
+      "properties": [
+        {
+          "name": "interlynk:cpe:index_tag",
+          "value": "v1.18.2"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "no approved exact CPE mapping for this release"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "oss-index"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "unmapped"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "vendored"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "b860ddbf42617a68",
+      "dependsOn": [
+        "1f8c01f79d57da0f",
+        "41cc5efe54ec1a54",
+        "7d43d078e1048236",
+        "875c1cd05e7afdd3",
+        "97933a211fd54d52",
+        "e599c742c151f864",
+        "f526b51379701599"
+      ]
+    },
+    {
+      "ref": "1f8c01f79d57da0f",
+      "dependsOn": []
+    },
+    {
+      "ref": "41cc5efe54ec1a54",
+      "dependsOn": []
+    },
+    {
+      "ref": "7d43d078e1048236",
+      "dependsOn": []
+    },
+    {
+      "ref": "875c1cd05e7afdd3",
+      "dependsOn": []
+    },
+    {
+      "ref": "97933a211fd54d52",
+      "dependsOn": []
+    },
+    {
+      "ref": "e599c742c151f864",
+      "dependsOn": []
+    },
+    {
+      "ref": "f526b51379701599",
+      "dependsOn": []
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "unknown",
+      "dependencies": [
+        "b860ddbf42617a68"
+      ]
+    }
+  ]
+}

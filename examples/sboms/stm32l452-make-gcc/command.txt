@@ -1,0 +1,1 @@
+lynkctl generate projects/eclipse-gcc --provider gnu-make --project-root . --make-target all --map-file testdata/sbom_demo_make_GCC.map --exclude-unused --vendored-root ../../Drivers/ST --vendored-root ../../Drivers/CMSIS_DSP --vendored-root ../../Drivers/STM32L4xx_HAL_Driver --vendored-root ../../Drivers/CRC --reproducible --timestamp 2026-12-02T00:00:00Z

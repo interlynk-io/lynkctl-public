@@ -1,0 +1,956 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:f85a527f-c631-50d0-ae8b-89b4bc7641ed",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-02T00:00:00Z",
+    "lifecycles": [
+      {
+        "phase": "post-build"
+      }
+    ],
+    "tools": {
+      "components": [
+        {
+          "bom-ref": "tool:lynkctl",
+          "type": "application",
+          "supplier": {
+            "name": "Interlynk Inc",
+            "url": [
+              "https://www.interlynk.io"
+            ]
+          },
+          "name": "lynkctl",
+          "version": "v0.4.4",
+          "externalReferences": [
+            {
+              "url": "https://github.com/interlynk-io/lynkctl",
+              "type": "vcs"
+            }
+          ],
+          "properties": [
+            {
+              "name": "interlynk:cpe:source",
+              "value": "native-policy"
+            },
+            {
+              "name": "interlynk:cpe:status",
+              "value": "product_unmapped"
+            },
+            {
+              "name": "interlynk:cpe:reason",
+              "value": "no reviewed exact tool binding for this producer and release; similarly named products and runtimes are separate"
+            }
+          ]
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "3fdf537f896a71e6",
+      "type": "application",
+      "name": "sbom_demo_cmake_GCC",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8d5db8f582cfee258ffc30b8603dc31d56e65ea8343b96b16e6e5f9f0838030b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "09360eb04d162f88e72b1d7b0fe0569214066bce00e7c1b986c0942eec8897b318be17a95b73747abbe75d2998471fd80388a3825600c688f95c5bcc4445921c"
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "sbom_demo_cmake_GCC.bin",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "09360eb04d162f88e72b1d7b0fe0569214066bce00e7c1b986c0942eec8897b318be17a95b73747abbe75d2998471fd80388a3825600c688f95c5bcc4445921c"
+            }
+          ],
+          "type": "distribution"
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "sbom_demo_cmake_GCC.bin"
+        },
+        {
+          "name": "interlynk:build:artifact",
+          "value": "/srv/lynkctl-examples/stm32l452-gcc/build/bin/sbom_demo_cmake_GCC.elf"
+        },
+        {
+          "name": "interlynk:build:system",
+          "value": "cmake"
+        },
+        {
+          "name": "interlynk:build:target",
+          "value": "sbom_demo_cmake_GCC"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "application identity requires a reviewed product binding or explicit CPE declaration"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "native-policy"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "product_unmapped"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "cdx:reproducible",
+        "value": "true"
+      },
+      {
+        "name": "interlynk:dependency_graph:completeness",
+        "value": "unknown"
+      },
+      {
+        "name": "interlynk:oss_index_db:built_at",
+        "value": "2026-11-07T19:58:20Z"
+      },
+      {
+        "name": "interlynk:oss_index_db:db_key",
+        "value": "oss-index/oss-index-v3-20261107.db.zst"
+      },
+      {
+        "name": "interlynk:oss_index_db:format_version",
+        "value": "3"
+      },
+      {
+        "name": "interlynk:oss_index_db:sha256",
+        "value": "ce683a96945be407bb2d37db8a8964cedf1c8c83846d13010e64d96130e6202f"
+      },
+      {
+        "name": "interlynk:oss_index_db:size_compressed",
+        "value": "440126085"
+      },
+      {
+        "name": "interlynk:oss_index_db:size_uncompressed",
+        "value": "1441935360"
+      }
+    ]
+  },
+  "components": [
+    {
+      "bom-ref": "296dfa9ff4923790",
+      "type": "library",
+      "supplier": {
+        "name": "Arm Limited",
+        "url": [
+          "https://github.com/ARM-software/CMSIS_5"
+        ]
+      },
+      "name": "arm_cortexM4lf_math",
+      "version": "5.6.0",
+      "description": "Cortex Microcontroller Software Interface Standard (CMSIS) v5 — vendor-independent hardware abstraction layer for Cortex-M and Cortex-A processors, covering Core, DSP, NN, RTOS, and Driver components.",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "concluded"
+          }
+        }
+      ],
+      "purl": "pkg:github/arm-software/cmsis_5@5.6.0",
+      "externalReferences": [
+        {
+          "url": "https://github.com/ARM-software/CMSIS_5",
+          "type": "vcs"
+        },
+        {
+          "url": "libarm_cortexM4lf_math.a",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "856e8db12261a89857eda39d2182d48c4678e000386d52ef8be720aa802cc20feba260a0d8abbedc34d89f153c3fd7edb8d647338ee129c93786a0e2751f583c"
+            }
+          ],
+          "type": "distribution"
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:archive",
+          "value": "archive"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:filename",
+          "value": "libarm_cortexM4lf_math.a"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "structured"
+        },
+        {
+          "name": "interlynk:cpe:index_tag",
+          "value": "5.6.0"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "version selection policy is not confirmed release evidence: binary-source-confirmed"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "oss-index"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "version_unresolved"
+        },
+        {
+          "name": "interlynk:linker:archive_member",
+          "value": "arm_common_tables.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members",
+          "value": "arm_common_tables.o; arm_sin_f32.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members_count",
+          "value": "2"
+        },
+        {
+          "name": "interlynk:linker:contribution",
+          "value": "confirmed"
+        },
+        {
+          "name": "interlynk:linker:map_file",
+          "value": "sbom_demo_cmake_GCC.map"
+        },
+        {
+          "name": "interlynk:oss_index:indexed_range",
+          "value": "5.0.0–5.9.0"
+        },
+        {
+          "name": "interlynk:oss_index:version_candidates",
+          "value": "5.6.0"
+        },
+        {
+          "name": "interlynk:oss_index:version_method",
+          "value": "binary-source-confirmed"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "vendored"
+        },
+        {
+          "name": "lynkctl:link_type",
+          "value": "static"
+        }
+      ]
+    },
+    {
+      "bom-ref": "6f347f39c8102277",
+      "type": "library",
+      "name": "m",
+      "scope": "required",
+      "externalReferences": [
+        {
+          "url": "libm.a",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "1073cea4876936064172eafdb6f5d69e50878c592f90b5f6c2489244bd347097927b019c32fdced0551a5f5b72bbbfb1380cdd6a8f3cb410268c453c189dba25"
+            }
+          ],
+          "type": "distribution"
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:archive",
+          "value": "archive"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:filename",
+          "value": "libm.a"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "structured"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "runtime product/release binding is unverified; compiler, linker, IDE and saved-by versions are not independent runtime releases"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "native-policy"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "version_unresolved"
+        },
+        {
+          "name": "interlynk:linker:archive_member",
+          "value": "libm_a-ef_sqrt.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members",
+          "value": "libm_a-ef_sqrt.o; libm_a-wf_sqrt.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members_count",
+          "value": "2"
+        },
+        {
+          "name": "interlynk:linker:contribution",
+          "value": "confirmed"
+        },
+        {
+          "name": "interlynk:linker:map_file",
+          "value": "sbom_demo_cmake_GCC.map"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "system-provided"
+        },
+        {
+          "name": "lynkctl:raw_name",
+          "value": "libm.a"
+        }
+      ]
+    },
+    {
+      "bom-ref": "875c1cd05e7afdd3",
+      "type": "library",
+      "supplier": {
+        "name": "STMicroelectronics",
+        "url": [
+          "https://github.com/STMicroelectronics"
+        ]
+      },
+      "authors": [
+        {
+          "name": "MCD Application Team"
+        }
+      ],
+      "name": "cmsis_device_l4",
+      "version": "v1.7.5",
+      "description": "CMSIS Device MCU Component for STM32L4 series, providing ARM core modules and device definitions for STM32 products.",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "concluded"
+          }
+        }
+      ],
+      "copyright": "2017 STMicroelectronics",
+      "purl": "pkg:github/stmicroelectronics/cmsis-device-l4@v1.7.5",
+      "externalReferences": [
+        {
+          "url": "https://github.com/stmicroelectronics/cmsis-device-l4",
+          "type": "vcs"
+        }
+      ],
+      "properties": [
+        {
+          "name": "interlynk:cpe:index_tag",
+          "value": "v1.7.5"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "no approved exact CPE mapping for this release"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "oss-index"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "unmapped"
+        },
+        {
+          "name": "interlynk:oss_index:indexed_range",
+          "value": "v1.5.1–v1.7.5"
+        },
+        {
+          "name": "interlynk:oss_index:match_scope",
+          "value": "matched files only; not whole-release verification"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "vendored"
+        }
+      ]
+    },
+    {
+      "bom-ref": "94f1f697637ddf66",
+      "type": "library",
+      "supplier": {
+        "name": "newlib project"
+      },
+      "name": "nosys",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "LicenseRef-newlib",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "libnosys.a",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "1b4120ef7ea1e3e7c5f5283234b9bf9a7d351f9fe2ccc5fec0e7122fb24a758b3b24bd776f05d760edcc4b4e93af15ac9ce2bac77aa4f4660383aadfb6e1d0e4"
+            }
+          ],
+          "type": "distribution"
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:archive",
+          "value": "archive"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:filename",
+          "value": "libnosys.a"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "structured"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "runtime product/release binding is unverified; compiler, linker, IDE and saved-by versions are not independent runtime releases"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "native-policy"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "version_unresolved"
+        },
+        {
+          "name": "interlynk:linker:archive_member",
+          "value": "_exit.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members",
+          "value": "_exit.o; close.o; fstat.o; getpid.o; isatty.o; kill.o; lseek.o; read.o; sbrk.o; write.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members_count",
+          "value": "10"
+        },
+        {
+          "name": "interlynk:linker:contribution",
+          "value": "confirmed"
+        },
+        {
+          "name": "interlynk:linker:map_file",
+          "value": "sbom_demo_cmake_GCC.map"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "precompiled"
+        },
+        {
+          "name": "lynkctl:link_type",
+          "value": "static"
+        }
+      ]
+    },
+    {
+      "bom-ref": "97933a211fd54d52",
+      "type": "library",
+      "supplier": {
+        "name": "Arm Limited",
+        "url": [
+          "https://github.com/ARM-software/CMSIS_5"
+        ]
+      },
+      "name": "CMSIS_5",
+      "version": "5.6.0",
+      "description": "Cortex Microcontroller Software Interface Standard (CMSIS) v5 — vendor-independent hardware abstraction layer for Cortex-M and Cortex-A processors, covering Core, DSP, NN, RTOS, and Driver components.",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "concluded"
+          }
+        }
+      ],
+      "copyright": "2009-2019 Arm Limited; 2018-2019 Arm Limited; 2009-2018 Arm Limited; 2017-2019 IAR Systems; 2017-2019 Arm Limited",
+      "purl": "pkg:github/arm-software/cmsis_5@5.6.0",
+      "externalReferences": [
+        {
+          "url": "https://github.com/ARM-software/CMSIS_5",
+          "type": "vcs"
+        }
+      ],
+      "properties": [
+        {
+          "name": "interlynk:cpe:index_tag",
+          "value": "5.6.0"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "no approved exact CPE mapping for this release"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "oss-index"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "unmapped"
+        },
+        {
+          "name": "interlynk:oss_index:indexed_range",
+          "value": "5.0.0–5.9.0"
+        },
+        {
+          "name": "interlynk:oss_index:matched_file_count",
+          "value": "8"
+        },
+        {
+          "name": "interlynk:version:source_observation",
+          "value": "V5.2.0"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "vendored"
+        }
+      ]
+    },
+    {
+      "bom-ref": "baa27452e5fd9f73",
+      "type": "library",
+      "supplier": {
+        "name": "Ubuntu Developers"
+      },
+      "name": "gcc",
+      "version": "13.2.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later WITH GCC-exception-3.1",
+            "acknowledgement": "concluded"
+          }
+        },
+        {
+          "license": {
+            "name": "gcc composite license notices",
+            "acknowledgement": "declared",
+            "text": {
+              "content": "VGhpcyBpcyBhIGRlYmlhbiBwYWNrYWdlIG9mIEdOVSBHQ0MgY29tcGlsZWQgYXMgYSBiYXJlIG1ldGFsIGNvbXBpbGVyCmZvciBlbWJlZGRlZCBBUk0gY2hpcHMgdXNpbmcgdGhlIGNvcnRleC1tMCBhbmQgY29ydGV4LW0zCmFyY2hpdGVjdHVyZXMuCgpUaGlzIGNvcHlyaWdodCBmaWxlIGNvdmVycyBvbmx5IHRoZSBwYWNrYWdpbmcgb2YgdGhlIGNvbXBpbGVyIGFuZCBub3QKdGhlIGNvbXBpbGVyIGl0c2VsZi4gVGhlIGNvcHlyaWdodCBmb3IgR0NDIGNhbiBiZSBmb3VuZCBpbiB0aGUgY29weXJpZ2h0IGZpbGUKb2YgdGhlIGdjYyBkZWJpYW4gcGFja2FnZS4KCkNvcHlyaWdodDogR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UKCkNvcHlyaWdodCDCqSAyMDEzIEtlaXRoIFBhY2thcmQKCk9uIERlYmlhbiBHTlUvTGludXggc3lzdGVtcywgdGhlIGNvbXBsZXRlIHRleHQgb2YgdGhlIEdOVSBHZW5lcmFsClB1YmxpYyBMaWNlbnNlIGNhbiBiZSBmb3VuZCBpbiBgL3Vzci9zaGFyZS9jb21tb24tbGljZW5zZXMvR1BMJy4K",
+              "contentType": "text/plain",
+              "encoding": "base64"
+            }
+          }
+        }
+      ],
+      "purl": "pkg:deb/ubuntu/gcc-arm-none-eabi@15:13.2.rel1-2?arch=arm64",
+      "externalReferences": [
+        {
+          "url": "https://developer.arm.com/open-source/gnu-toolchain/gnu-rm",
+          "type": "website"
+        },
+        {
+          "url": "libgcc.a",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "c74daffedab9cc4e521e6ae898520ffbbfdbb0fff0d51bf07f4ff9532ff7693083a0f70e878bbe4bd057b7c501bb6bc07977c198706b8a7b26fafbf732de2e9e"
+            }
+          ],
+          "type": "distribution"
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:archive",
+          "value": "archive"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:filename",
+          "value": "libgcc.a"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "structured"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "runtime product/release binding is unverified; compiler, linker, IDE and saved-by versions are not independent runtime releases"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "native-policy"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "version_unresolved"
+        },
+        {
+          "name": "interlynk:linker:archive_member",
+          "value": "_arm_addsubdf3.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members",
+          "value": "_arm_addsubdf3.o; _arm_cmpdf2.o; _arm_fixdfsi.o; _arm_muldf3.o; _arm_muldivdf3.o; _arm_unorddf2.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members_count",
+          "value": "6"
+        },
+        {
+          "name": "interlynk:linker:contribution",
+          "value": "confirmed"
+        },
+        {
+          "name": "interlynk:linker:map_file",
+          "value": "sbom_demo_cmake_GCC.map"
+        },
+        {
+          "name": "interlynk:os:package",
+          "value": "gcc-arm-none-eabi"
+        },
+        {
+          "name": "interlynk:os:package_arch",
+          "value": "arm64"
+        },
+        {
+          "name": "interlynk:os:package_manager",
+          "value": "dpkg"
+        },
+        {
+          "name": "interlynk:os:package_version",
+          "value": "15:13.2.rel1-2"
+        },
+        {
+          "name": "interlynk:runtime:family",
+          "value": "gcc"
+        },
+        {
+          "name": "interlynk:runtime:notice_file",
+          "value": "/usr/share/doc/gcc-arm-none-eabi/copyright"
+        },
+        {
+          "name": "interlynk:runtime:notice_kind",
+          "value": "package-copyright"
+        },
+        {
+          "name": "interlynk:runtime:notice_sha256",
+          "value": "ba40708beab7133c5b5bc25f28b4fc677617aabdb1368c1889b859b335edf0a1"
+        },
+        {
+          "name": "interlynk:runtime:package",
+          "value": "gcc-arm-none-eabi"
+        },
+        {
+          "name": "interlynk:runtime:package_version",
+          "value": "15:13.2.rel1-2"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "precompiled"
+        },
+        {
+          "name": "lynkctl:link_type",
+          "value": "static"
+        },
+        {
+          "name": "lynkctl:raw_name",
+          "value": "gcc"
+        }
+      ]
+    },
+    {
+      "bom-ref": "bf8267857a47ba33",
+      "type": "library",
+      "supplier": {
+        "name": "newlib project"
+      },
+      "name": "c_nano",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "LicenseRef-newlib",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "libc_nano.a",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "0f54e575ba1fc157dab6ddec0634a00f0a9bedf3ec48f9fe7067367ab05c216c8f8e5cd2423a19e6450526d315f5545349f685ad12946f00d50ad486d4d27fee"
+            }
+          ],
+          "type": "distribution"
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:archive",
+          "value": "archive"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:filename",
+          "value": "libc_nano.a"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "structured"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "runtime product/release binding is unverified; compiler, linker, IDE and saved-by versions are not independent runtime releases"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "native-policy"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "version_unresolved"
+        },
+        {
+          "name": "interlynk:linker:archive_member",
+          "value": "libc_a-__atexit.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members",
+          "value": "libc_a-__atexit.o; libc_a-__call_atexit.o; libc_a-abort.o; libc_a-assert.o; libc_a-atexit.o; libc_a-callocr.o; libc_a-closer.o; libc_a-ctype_.o; libc_a-dtoa.o; libc_a-errno.o; libc_a-exit.o; libc_a-fflush.o; libc_a-findfp.o; libc_a-fini.o; libc_a-fprintf.o; libc_a-freer.o; libc_a-fstatr.o; libc_a-fvwrite.o; libc_a-fwalk.o; libc_a-impure.o; libc_a-init.o; libc_a-isattyr.o; libc_a-locale.o; libc_a-localeconv.o; libc_a-lseekr.o; libc_a-makebuf.o; libc_a-malloc.o; libc_a-mallocr.o; libc_a-mbtowc_r.o; libc_a-memchr.o; libc_a-memcpy.o; libc_a-memmove.o; libc_a-memset.o; libc_a-mlock.o; libc_a-mprec.o; libc_a-msizer.o; libc_a-nano-svfprintf.o; libc_a-nano-vfprintf.o; libc_a-nano-vfprintf_float.o; libc_a-nano-vfprintf_i.o; libc_a-rand.o; libc_a-readr.o; libc_a-reallocr.o; libc_a-reent.o; libc_a-sbrkr.o; libc_a-signal.o; libc_a-signalr.o; libc_a-sprintf.o; libc_a-stdio.o; libc_a-strcmp.o; libc_a-strlen.o; libc_a-wbuf.o; libc_a-wctomb_r.o; libc_a-writer.o; libc_a-wsetup.o"
+        },
+        {
+          "name": "interlynk:linker:archive_members_count",
+          "value": "55"
+        },
+        {
+          "name": "interlynk:linker:contribution",
+          "value": "confirmed"
+        },
+        {
+          "name": "interlynk:linker:map_file",
+          "value": "sbom_demo_cmake_GCC.map"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "precompiled"
+        },
+        {
+          "name": "lynkctl:link_type",
+          "value": "static"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ebd5ae638fbf6629",
+      "type": "library",
+      "supplier": {
+        "name": "Lammert Bies",
+        "url": [
+          "https://github.com/lammertb/libcrc"
+        ]
+      },
+      "authors": [
+        {
+          "name": "Lammert Bies"
+        }
+      ],
+      "name": "libcrc",
+      "version": "master",
+      "description": "Multi-platform MIT-licensed CRC library in C, developed since 1999 and published with API documentation at libcrc.org.",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "concluded"
+          }
+        }
+      ],
+      "copyright": "1999-2018 Lammert Bies",
+      "purl": "pkg:github/lammertb/libcrc@master",
+      "externalReferences": [
+        {
+          "url": "https://github.com/lammertb/libcrc",
+          "type": "vcs"
+        }
+      ],
+      "properties": [
+        {
+          "name": "interlynk:cpe:index_tag",
+          "value": "master"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "no approved exact CPE mapping for this release"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "oss-index"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "unmapped"
+        },
+        {
+          "name": "interlynk:oss_index:indexed_range",
+          "value": "master, v2.0"
+        },
+        {
+          "name": "interlynk:oss_index:match_scope",
+          "value": "matched files only; not whole-release verification"
+        },
+        {
+          "name": "interlynk:oss_index:version_method",
+          "value": "unique-dedup"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "vendored"
+        }
+      ]
+    },
+    {
+      "bom-ref": "f526b51379701599",
+      "type": "library",
+      "supplier": {
+        "name": "STMicroelectronics"
+      },
+      "name": "STM32CubeL4",
+      "version": "v1.18.2",
+      "description": "STM32Cube firmware package declared by CubeMX project metadata for L4",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "LicenseRef-SLA0044",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "purl": "pkg:github/stmicroelectronics/stm32cubel4@v1.18.2",
+      "externalReferences": [
+        {
+          "url": "https://github.com/STMicroelectronics/STM32CubeL4",
+          "type": "vcs"
+        }
+      ],
+      "properties": [
+        {
+          "name": "interlynk:cpe:index_tag",
+          "value": "v1.18.2"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "no approved exact CPE mapping for this release"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "oss-index"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "unmapped"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "vendored"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "3fdf537f896a71e6",
+      "dependsOn": [
+        "296dfa9ff4923790",
+        "6f347f39c8102277",
+        "875c1cd05e7afdd3",
+        "94f1f697637ddf66",
+        "97933a211fd54d52",
+        "baa27452e5fd9f73",
+        "bf8267857a47ba33",
+        "ebd5ae638fbf6629",
+        "f526b51379701599"
+      ]
+    },
+    {
+      "ref": "296dfa9ff4923790",
+      "dependsOn": []
+    },
+    {
+      "ref": "6f347f39c8102277",
+      "dependsOn": []
+    },
+    {
+      "ref": "875c1cd05e7afdd3",
+      "dependsOn": []
+    },
+    {
+      "ref": "94f1f697637ddf66",
+      "dependsOn": []
+    },
+    {
+      "ref": "97933a211fd54d52",
+      "dependsOn": []
+    },
+    {
+      "ref": "baa27452e5fd9f73",
+      "dependsOn": []
+    },
+    {
+      "ref": "bf8267857a47ba33",
+      "dependsOn": []
+    },
+    {
+      "ref": "ebd5ae638fbf6629",
+      "dependsOn": []
+    },
+    {
+      "ref": "f526b51379701599",
+      "dependsOn": []
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "unknown",
+      "dependencies": [
+        "3fdf537f896a71e6"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+lynkctl generate project --provider ccs --ccs-config Debug --distribution-file project/Debug/hello.bin --reproducible --timestamp 2026-12-02T00:00:00Z
