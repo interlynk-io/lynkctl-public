@@ -1,0 +1,381 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:625ba50e-162c-5d98-9f2a-04af11925b59",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-02T00:00:00Z",
+    "lifecycles": [
+      {
+        "phase": "post-build"
+      }
+    ],
+    "tools": {
+      "components": [
+        {
+          "bom-ref": "tool:lynkctl",
+          "type": "application",
+          "supplier": {
+            "name": "Interlynk Inc",
+            "url": [
+              "https://www.interlynk.io"
+            ]
+          },
+          "name": "lynkctl",
+          "version": "v0.4.4",
+          "externalReferences": [
+            {
+              "url": "https://github.com/interlynk-io/lynkctl",
+              "type": "vcs"
+            }
+          ],
+          "properties": [
+            {
+              "name": "interlynk:cpe:source",
+              "value": "native-policy"
+            },
+            {
+              "name": "interlynk:cpe:status",
+              "value": "product_unmapped"
+            },
+            {
+              "name": "interlynk:cpe:reason",
+              "value": "no reviewed exact tool binding for this producer and release; similarly named products and runtimes are separate"
+            }
+          ]
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "c9f2beb89ccd2983",
+      "type": "firmware",
+      "name": "hello",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "944defc47f1c26081e0ff9b115163aa87d1017a463c279035cde03680ce34f52"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bf8b01f3419973cc3868a44d889fdd04028690c954c1af357ffbffbbc57834ae4283df1d109eec22dbd4e300e4cd15c993888798e0d67e74c3ae81eeb9d653bc"
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "hello.bin",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "bf8b01f3419973cc3868a44d889fdd04028690c954c1af357ffbffbbc57834ae4283df1d109eec22dbd4e300e4cd15c993888798e0d67e74c3ae81eeb9d653bc"
+            }
+          ],
+          "type": "distribution"
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "hello.bin"
+        },
+        {
+          "name": "interlynk:build:configuration",
+          "value": "Debug"
+        },
+        {
+          "name": "interlynk:build:endian",
+          "value": "little"
+        },
+        {
+          "name": "interlynk:build:output_format",
+          "value": "ELF"
+        },
+        {
+          "name": "interlynk:build:system",
+          "value": "ti-ccs"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "application identity requires a reviewed product binding or explicit CPE declaration"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "native-policy"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "product_unmapped"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "cdx:reproducible",
+        "value": "true"
+      },
+      {
+        "name": "interlynk:oss_index_db:built_at",
+        "value": "2026-11-07T19:58:20Z"
+      },
+      {
+        "name": "interlynk:oss_index_db:db_key",
+        "value": "oss-index/oss-index-v3-20261107.db.zst"
+      },
+      {
+        "name": "interlynk:oss_index_db:format_version",
+        "value": "3"
+      },
+      {
+        "name": "interlynk:oss_index_db:sha256",
+        "value": "ce683a96945be407bb2d37db8a8964cedf1c8c83846d13010e64d96130e6202f"
+      },
+      {
+        "name": "interlynk:oss_index_db:size_compressed",
+        "value": "440126085"
+      },
+      {
+        "name": "interlynk:oss_index_db:size_uncompressed",
+        "value": "1441935360"
+      }
+    ]
+  },
+  "components": [
+    {
+      "bom-ref": "1e49be4f0b07183d",
+      "type": "library",
+      "supplier": {
+        "name": "Texas Instruments",
+        "url": [
+          "https://www.ti.com"
+        ]
+      },
+      "name": "rtsv7M4_T_le_v4SPD16_eabi.lib",
+      "version": "20.2.7.LTS",
+      "scope": "required",
+      "purl": "pkg:generic/texas-instruments/rtsv7M4_T_le_v4SPD16_eabi.lib",
+      "properties": [
+        {
+          "name": "bsi:component:archive",
+          "value": "archive"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:filename",
+          "value": "rtsv7M4_T_le_v4SPD16_eabi.lib"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "structured"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "runtime product/release binding is unverified; compiler, linker, IDE and saved-by versions are not independent runtime releases"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "native-policy"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "version_unresolved"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "precompiled"
+        },
+        {
+          "name": "lynkctl:link_type",
+          "value": "static"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ac33642671c51a23",
+      "type": "device",
+      "supplier": {
+        "name": "Texas Instruments",
+        "url": [
+          "https://www.ti.com"
+        ]
+      },
+      "name": "TM4C123GH6PM",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "cdx:device:function",
+          "value": "microcontroller"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "hardware model and required attributes lack a reviewed exact hardware CPE; software and generic cores are not substitutes"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "native-policy"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "product_unmapped"
+        }
+      ]
+    },
+    {
+      "bom-ref": "c455cfb2628f1498",
+      "type": "application",
+      "supplier": {
+        "name": "Texas Instruments",
+        "url": [
+          "https://www.ti.com"
+        ]
+      },
+      "name": "armcl",
+      "version": "20.2.7.LTS",
+      "scope": "excluded",
+      "purl": "pkg:generic/texas-instruments/armcl@20.2.7.LTS",
+      "properties": [
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "no reviewed exact tool binding for this producer and release; similarly named products and runtimes are separate"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "native-policy"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "product_unmapped"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "precompiled"
+        },
+        {
+          "name": "lynkctl:scope:exclusion_reason",
+          "value": "compiler is a build tool and is not shipped in the firmware"
+        }
+      ]
+    },
+    {
+      "bom-ref": "d4700b0befd3ae1a",
+      "type": "framework",
+      "supplier": {
+        "name": "Texas Instruments",
+        "url": [
+          "https://www.ti.com"
+        ]
+      },
+      "name": "TivaWare",
+      "version": "2.2.0.295",
+      "scope": "required",
+      "purl": "pkg:generic/texas-instruments/TivaWare@2.2.0.295",
+      "properties": [
+        {
+          "name": "interlynk:build:configuration",
+          "value": "Debug"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "no reviewed native product-to-CPE binding; repository or package names alone are insufficient"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "native-policy"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "product_unmapped"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "sdk"
+        }
+      ]
+    },
+    {
+      "bom-ref": "da977280792756b9",
+      "type": "library",
+      "supplier": {
+        "name": "Texas Instruments",
+        "url": [
+          "https://www.ti.com"
+        ]
+      },
+      "name": "driverlib.lib",
+      "scope": "required",
+      "purl": "pkg:generic/texas-instruments/driverlib.lib",
+      "properties": [
+        {
+          "name": "bsi:component:archive",
+          "value": "archive"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:filename",
+          "value": "driverlib.lib"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "structured"
+        },
+        {
+          "name": "interlynk:cpe:reason",
+          "value": "no reviewed native product-to-CPE binding; repository or package names alone are insufficient"
+        },
+        {
+          "name": "interlynk:cpe:source",
+          "value": "native-policy"
+        },
+        {
+          "name": "interlynk:cpe:status",
+          "value": "product_unmapped"
+        },
+        {
+          "name": "lynkctl:install_method",
+          "value": "precompiled"
+        },
+        {
+          "name": "lynkctl:link_type",
+          "value": "static"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "c9f2beb89ccd2983",
+      "dependsOn": [
+        "1e49be4f0b07183d",
+        "ac33642671c51a23",
+        "d4700b0befd3ae1a",
+        "da977280792756b9"
+      ]
+    },
+    {
+      "ref": "1e49be4f0b07183d",
+      "dependsOn": []
+    },
+    {
+      "ref": "ac33642671c51a23",
+      "dependsOn": []
+    },
+    {
+      "ref": "c455cfb2628f1498",
+      "dependsOn": []
+    },
+    {
+      "ref": "d4700b0befd3ae1a",
+      "dependsOn": []
+    },
+    {
+      "ref": "da977280792756b9",
+      "dependsOn": []
+    }
+  ]
+}
